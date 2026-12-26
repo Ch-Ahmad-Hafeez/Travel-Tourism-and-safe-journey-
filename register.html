@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | Safar Travels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><img src="images/logo.svg" alt="Safar Travels logo">Safar Travels</a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact Us</a>
+<a href="register.html" class="active" aria-current="page">Register</a>
+</nav>
+</header>
+<main>
+<h1>Create your account</h1>
+<form method="dialog">
+<label for="name">Full name</label>
+<input type="text" id="name" name="name" required >
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required >
+<label for="phone">Phone number</label>
+<input type="tel" id="phone" name="phone" required >
+<label for="password">Password (at least 8 characters)</label>
+<input type="password" id="password" name="password" required minlength="8">
+<label for="confirm">Confirm password</label>
+<input type="password" id="confirm" name="confirm" required minlength="8">
+<label for="place">Favourite destination</label>
+<select id="place" name="place"><option>Hunza</option><option>Skardu</option><option>Swat</option></select>
+<label class="check"><input type="checkbox" required> I agree to the terms</label>
+<button type="submit">Register</button>
+<p><small>Design only: no account is created.</small></p>
+</form>
+</main>
+<footer>
+<p>&copy; 2026 Safar Travels. Student project for Applications of ICT.</p>
+</footer>
+</body>
+</html>

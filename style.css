@@ -1,0 +1,53 @@
+/* Colours used across the site */
+:root { --teal: #0f4c5c; --apricot: #f2a65a; --mist: #eef6f7; --ink: #1d2b30; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Trebuchet MS", Verdana, sans-serif; line-height: 1.6; color: var(--ink); background: var(--mist); }
+h1, h2 { font-family: Georgia, serif; color: var(--teal); line-height: 1.25; }
+a { color: var(--teal); }
+
+/* Header and navigation */
+header { background: var(--teal); padding: 12px 5%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.logo { display: flex; align-items: center; gap: 10px; color: white; text-decoration: none; font: bold 1.4rem Georgia, serif; }
+.logo img { width: 44px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { color: white; text-decoration: none; padding: 8px 12px; border-bottom: 3px solid transparent; }
+nav a:hover, nav a.active { border-bottom-color: var(--apricot); }
+
+main { max-width: 1050px; margin: 0 auto; padding: 24px 5% 40px; min-height: 70vh; }
+
+/* Home page banner */
+.hero { padding: 70px 30px 190px; border-radius: 6px; background: url("images/hunza.jpg") center bottom / cover; }
+.hero h1 { font-size: 2.4rem; max-width: 620px; margin: 0; background: rgba(255,255,255,0.88); padding: 14px; }
+.hero p { background: white; display: inline-block; padding: 6px 12px; margin-right: 10px; }
+.button, button { display: inline-block; background: var(--apricot); color: var(--ink); border: 0; border-radius: 4px; padding: 11px 20px; font: bold 1rem "Trebuchet MS", sans-serif; text-decoration: none; cursor: pointer; }
+
+/* Cards and pictures */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+article, figure { margin: 0; background: white; border-top: 4px solid var(--apricot); }
+article { padding: 0 16px; }
+figure img { width: 100%; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+figcaption { padding: 10px; }
+.grid a { text-decoration: none; color: var(--ink); }
+
+/* Tables and forms */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #c5d9dd; padding: 10px; text-align: left; }
+th { background: var(--teal); color: white; }
+form { max-width: 520px; background: white; padding: 22px; border-radius: 6px; }
+label { display: block; font-weight: bold; margin-bottom: 4px; }
+input, textarea, select { width: 100%; padding: 10px; margin-bottom: 14px; border: 1px solid #8aa; border-radius: 4px; font: inherit; }
+.check { font-weight: normal; }
+.check input { width: auto; }
+
+footer { background: var(--teal); color: white; text-align: center; padding: 10px; }
+
+/* Tablet and mobile screens */
+@media (max-width: 800px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 550px) {
+  .grid { grid-template-columns: 1fr; }
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { padding: 24px 14px 150px; }
+  .hero h1 { font-size: 1.6rem; }
+  th, td { padding: 6px; font-size: 0.85rem; }
+}
